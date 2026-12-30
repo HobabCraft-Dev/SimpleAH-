@@ -1,0 +1,10 @@
+name: SimpleAH
+version: '1.0'
+author: narengiy
+main: me.narengiy.ah.SimpleAH
+api-version: '1.21'
+depend: [Essentials]
+commands:
+  ah:
+    description: Auction house
+    usage: /ah [sell <price> | <search>]
